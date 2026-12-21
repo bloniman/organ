@@ -12,8 +12,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: 9.7.1
+      - run: unzip -o MinusOrgans-source.zip
       - run: gradle build
+        working-directory: MinusOrgans
       - uses: actions/upload-artifact@v6
         with:
           name: MinusOrgans
-          path: build/libs/*.jar
+          path: MinusOrgans/build/libs/*.jar
