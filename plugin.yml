@@ -1,0 +1,12 @@
+name: MinusOrgans
+version: 1.0.0
+main: me.minusorgans.MinusOrgans
+api-version: '1.21.11'
+commands:
+  minusorgans:
+    aliases: [mo]
+    usage: "/mo <start|stop|list|reset [player]|give <player> <part>>"
+    permission: minusorgans.admin
+permissions:
+  minusorgans.admin:
+    default: op
